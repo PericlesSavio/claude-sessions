@@ -68,4 +68,4 @@ Inside the viewer: `r` restore, `d` delete, `q` back.
 
 ## Version
 
-0.2.0
+0.2.1
